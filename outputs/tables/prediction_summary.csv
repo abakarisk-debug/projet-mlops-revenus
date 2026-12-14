@@ -1,0 +1,3 @@
+income_predicted,effectif,proba_moyenne,part_%
+<=50K,5740,0.257,59.29
+>50K,3941,0.676,40.71
